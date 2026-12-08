@@ -1,0 +1,110 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=blue,urlcolor=blue}
+\graphicspath{{../results/figures/}}
+\input{../results/tables/numbers.tex}
+\title{Reconstructing Recorded Co-attendance in Operation Infinito\\
+\large A Comparison of Additive and Multiplicative Effects, Block Models, and ERGMs}
+\author{Machine Learning II research project\\ Bocconi University}
+\date{8 December 2026}
+\setlength{\parskip}{3pt}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Network models used in forensic analysis must distinguish patterns in available records from relationships in the underlying population. We compare additive and multiplicative effects (AME), stochastic block models (SBMs), and exponential random graph models (ERGMs) on the published 84-person Operation Infinito co-attendance network. We use \StudySplits{} shared outcome-blind dyad masks, select specifications by validation log loss, and compare marginal probabilities on test dyads. Mean selected test log loss was lowest for \BestBlindFamily{} with topology alone (\BestBlindLoss{}) and for \BestRoleFamily{} with a judicially coded leadership covariate (\BestRoleLoss{}). We examine transitivity, degree dispersion, locale structure and finite-chain diagnostics. Limited AME mixing and unstable unregularized ERGM estimation qualify the comparison. The exercise concerns replication of a surveillance-derived meeting record within a selected roster. Its dyad probabilities have no direct interpretation as financial flows, future conduct, or individual culpability.
+\end{abstract}
+\noindent\textbf{Keywords.} Bayesian network models, eigenmodel, stochastic block model, ERGM, surveillance data, dyad prediction.
+
+\section{Introduction}
+
+Network evidence in an economic crime investigation can take the form of co-attendance, case-file references, or documented relationships between entities. Dependence across these observations changes which missing links a model can plausibly reconstruct. A node-specific term can account for individuals who appear repeatedly, but by itself provides limited control over which constellations of individuals form triangles. A block model can represent common connectivity profiles with a compact partition. An exponential-family model can instead attach a parameter directly to a network feature such as shared partners. For graph reconstruction, these mechanisms can yield different probabilities even when the models agree on average density.
+
+We ask whether adding a low-rank symmetric interaction to a probit social relations model improves reconstruction of recorded co-attendance and reproduces degree dispersion, triadic closure, and documented locale structure as well as an SBM or ERGM. We compare topology-only fits and fits that receive the same external leadership covariate. Our target is transductive: both endpoints of a masked dyad are already in the roster. The source investigators' cross-roster evaluation and forecasting future meetings are distinct tasks.
+
+Hoff's review \cite{hoff2021} motivates the additive-to-multiplicative ladder and separates second-order node heterogeneity from higher-order dependence. The symmetric eigenmodel \cite{hoff2008} supplies a common representation for assortative, disassortative, or smoothly varying connectivity. Legramanti et al.\ \cite{legramanti2022} introduced this Infinito replication network in a study of Gibbs-type partition priors and obtained block structures richer than a partition based on within-group density alone. Our study changes the prediction target and fits a simpler Dirichlet-process SBM for comparison. The observation design for the ERGM follows the face-value likelihood for partially observed networks \cite{handcock2010}. We contribute a reproducible comparative analysis of this record and a matched simulation exercise.
+
+\section{Data and exploratory analysis}
+
+\paragraph{Candidate datasets.} Infinito offers a manageable roster, a published provenance trail, independently coded locale references, and a leadership attribute. Operation Montagna also offers manageable surveillance datasets with clearer CC BY 4.0 licensing and relevance to procurement infiltration. Its meetings release has 101 nodes and 256 edges and its phone release has 100 nodes and 124 edges. The author-released roles file captures several attributes, while a uniformly coded external locality partition is not supplied as part of the comparable edge-list schema \cite{cavallaro2020,montagna2020}. Elliptic is closer to anti-money laundering in measurement, with 203,769 Bitcoin transactions, 234,355 directed payment edges, and 166 features, some derived from graph neighborhoods \cite{weber2019}. Its licit/illicit status concerns transaction labels and supplies no independent actor-community benchmark. Its scale, feature provenance and temporal DAG would demand substantially different estimators or a sampling design. We use Infinito, including its already-published conditioning on large locali, to compare all three families on one intact graph of manageable size. Further licensing and release details appear in the data documentation.
+
+\paragraph{Observation and roster.} The source authors compiled co-participation in 47 monitored meetings among 156 listed individuals, using data from the Italian investigation and information from judicial acts. Their preparation corrected several reported attendance omissions and excluded roster entries according to identity, attendance, and locale availability before selecting the five largest locali for modeling \cite{legramanti2022}. We use all 84 people in the published 84-by-84 within-roster adjacency matrix and leave the separate rectangular cross-roster data out of the analysis. There are 3,486 unordered pairs. An edge records co-attendance at one or more monitored meetings. The dyad is binary, symmetric, and pooled across the investigation period. A zero indicates no such co-attendance in this release. An artificially hidden dyad is unobserved in the experiment, while the diagonal is structurally ineligible. Roles and locali are coded from investigation documents, which provide a reference from outside the link matrix while sharing its institutional source and potential ascertainment biases. Role is an endpoint covariate. Locale is reserved for descriptive and recovery checks.
+
+\paragraph{Graph structure.} The network contains \Edges{} recorded ties (density \Density{}) and \Components{} connected component(s). Degree standard deviation is \DegreeSD{} and maximum degree is \DegreeMax{}. The network contains \Triangles{} triangles, global transitivity \Transitivity{}, and mean local clustering \MeanClustering{}. The within-minus-between locale density contrast is \GroupContrast{} and degree assortativity is \DegreeAssort{}. Figure~\ref{fig:eda} shows both degree variation and pairs that cut across the five locale boundaries. Under dyadic independence at the observed density, a wedge's closing edge would have probability near \Density{}. The higher observed closure motivates a richer dependence model. A group meeting creates a projected clique, so even high transitivity can result from aggregation. The original source has no directed role for a pair of meeting attendees. Reciprocity and sender--receiver dependence are therefore undefined for this response.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{eda.pdf}
+\caption{Anonymized adjacency ordered by recorded locale and then degree, with the marginal degree distribution. The vertical line gives mean degree.}
+\label{fig:eda}
+\end{figure}
+
+\section{Models}
+
+\subsection{Social relations and multiplicative effects}
+
+Following Hoff's equations (2.1), (2.3), (3.1), and (4.1), write the symmetric version with the latent response denoted by \(z\) and its observed threshold by \(y\). Start with $y_{ij}=\mathbb{1}(z_{ij}>0)$ and write
+\begin{align}
+z_{ij} &= \mu+\beta x_{ij}+a_i+a_j+\boldsymbol u_i^\top\Lambda\boldsymbol u_j+e_{ij},
+       & i<j,\qquad e_{ij}\overset{\mathrm{iid}}{\sim}\mathcal N(0,1).
+\label{eq:ame}
+\end{align}
+Here $x_{ij}$ is the count of endpoints coded as leaders, $a_i$ is the nodal effect, and $\Lambda$ is signed diagonal. The standard normal scale identifies the probit latent variable. Section 2's distinct sender and receiver share one node effect in the symmetric case. In the additive-only Gaussian latent model, two different dyads incident to node $i$ have covariance $\operatorname{Var}(a_i)$ after conditioning on $x$. Distinct nonincident dyads are independent under this additive prior. The rank term captures structured interactions among several nodes through a shared factor at each endpoint. For independent standard Gaussian factor rows and a fixed \(\Lambda\), averaging the product of the three interactions on a triangle gives \(\operatorname{tr}(\Lambda^3)\). This provides a concrete example of the third-order dependence emphasized in Hoff's Section 3. Given the latent effects, each edge probability is $\Phi(\mu+\beta x_{ij}+a_i+a_j+\boldsymbol u_i^\top\Lambda\boldsymbol u_j)$.
+
+Our ladder includes independent intercept and covariate probit fits, the symmetric SRM and SRRM, a rank-two fit with no additive term, and full AME fits of ranks 1, 2, 3 and 5, with and without role. We use \texttt{amen} 1.4.5 with symmetric binary outcomes and leave unavailable edges as \texttt{NA}. Normal latent responses for observed edges are sampled on the observed side of zero. Missing edges impose no truncation. Conditional updates of the regression, node effects and factors use the package's sampler \cite{hoff2021,albert1993}. An observation hook retains $\Phi(\eta_{ij}^{(s)})$ and the nodal and interaction terms at the original saved iterations, preserving transitions and random numbers. We verify its snapshots against the package's predictive replicate means and node means. The sensitivity fit tightens the regression $g$ prior to 30 for rank two with role. In the primary fit the binary default is data-scaled using the observed matrix.
+
+Sign changes, paired permutations and equivalent factorizations leave $U\Lambda U^\top$ unchanged. Its posterior mean and the distribution of its off-diagonal root mean square describe the interaction without identifying axis labels. Additive effects describe propensity to appear in recorded co-attendances at an otherwise fixed latent configuration. Changes in these effects can trade off against changes in the multiplicative component under inference, even after removing rotational or sign ambiguity.
+
+\subsection{Block models and random partitions}
+
+An undirected Bernoulli SBM assigns each vertex to $c_i$ and sets
+\begin{equation}
+  Y_{ij}\mid c,\pi \sim \mathrm{Bernoulli}(\pi_{c_i c_j}), \qquad
+  \pi_{kl}=\pi_{lk}.
+\end{equation}
+Fixed-$K$ Bayesian models use a symmetric Dirichlet prior on weights. We use independent $\mathrm{Beta}(1,1)$ priors on block probabilities and consider $K\in\{3,5,7\}$. In the Dirichlet-process (DP) version the Chinese restaurant process (CRP) assigns weight $n_{-i,k}$ to occupied groups and weight $\alpha$ to a new one \cite{ferguson1973,blackwell1973}. We use $\alpha=1$ and assess a joint alternative of $\alpha=3$ with a $\mathrm{Beta}(1/2,1/2)$ block prior. This stress test changes both factors and therefore cannot isolate either influence. A collapsed Gibbs step for assigning node $i$ multiplies the prior weight by
+\begin{equation}
+ \prod_{\ell}
+ \frac{B(A+s_{k\ell}^{(-i)}+e_{i\ell},\,
+         B_0+f_{k\ell}^{(-i)}+h_{i\ell})}
+ {B(A+s_{k\ell}^{(-i)},\,B_0+f_{k\ell}^{(-i)})},
+\label{eq:collapsed}
+\end{equation}
+where $B(\cdot,\cdot)$ is the beta function, $(s,f)$ are successes and failures excluding $i$, and $(e,h)$ are its observed incident successes and failures to group $\ell$. Each saved assignment yields beta draws from the conjugate full conditionals. Posterior co-assignment matrices, a representative partition minimizing squared distance to that matrix over sampled partitions, and adjusted Rand index (ARI) against recorded locales avoid arbitrary label matching. Block-pair averages are summarized under the representative partition.
+
+We also fit a five-block estimate by spectral initialization and classification-likelihood moves, followed by final ridge logistic estimation. Its degree-adjusted and role-informed variants add nodal intercepts and the same $x_{ij}$ as the AME and ERGM:
+\begin{equation}
+  \operatorname{logit}(p_{ij})=\theta_{c_i c_j}+\beta x_{ij}+\delta_i+\delta_j .
+\end{equation}
+The binary degree adjustment follows the motivation of Karrer and Newman \cite{karrer2011}, whose model uses a Poisson formulation. Here the block partition is estimated from training and held fixed during the ridge fit. Covariate and degree adjustment are plug-in estimates conditional on that partition, with partition uncertainty omitted.
+
+\subsection{Network statistics in an ERGM}
+
+An ERGM assigns whole-graph probability
+\begin{equation}
+P_{\boldsymbol\theta}(Y=y\mid X)=
+ \exp\{\boldsymbol\theta^\top g(y,X)-\psi(\boldsymbol\theta,X)\}.
+\label{eq:ergm}
+\end{equation}
+An edges-only model has constant dyad log odds. We consider edges with geometrically weighted degree, then edges with weighted degree and edgewise shared partners (GWESP), and edges-only and full variants with leadership \cite{hunter2007,krivitsky2023}. The decay in both weighted terms is fixed at 0.5. An endpoint-covariate term sums $x_{ij}$ over present edges. In a fully specified network, toggling $i j$ from absent to present changes the conditional log odds by the change statistic $\boldsymbol\theta^\top[g(y^{+ij})-g(y^{-ij})]$. The change in GWESP includes effects on other edges incident to newly formed triangles. A positive conditional GWESP coefficient does not identify a causal closure process.
+
+In conditional validation and test simulations, all missing dyads are free and known training edges and nonedges are fixed. The face-value likelihood sums over missing completions in estimation. For a dependent ERGM the observed-data score is
+\begin{equation}
+ \nabla_{\boldsymbol\theta}\ell_{\mathrm{obs}}=
+ \mathbb{E}_{\boldsymbol\theta}[g(Y,X)\mid Y_{\mathrm{train}},X]
+ -\mathbb{E}_{\boldsymbol\theta}[g(Y,X)\mid X].
+\label{eq:score}
+\end{equation}
+Both expectations are approximated by MCMC during estimation. Conditional simulation at the fitted coefficients marginalizes the other missing dyads. Plug-in inference in estimation and prediction differs from posterior averaging under AME or Bayesian SBM. We use \texttt{ergm} 4.12.0 and report estimation warnings and uncertainty. When the unrestricted MCMLE stalled, we added a fixed-budget regularized estimator using the same weighted statistics and observation model. It uses Gaussian penalties on raw coefficient scales and damped Monte Carlo Fisher steps driven by Eq.~\eqref{eq:score}. The study profile takes the mean of the last five updates after 20 steps. It reports the standardized penalized score and approximate Laplace intervals when the simulated penalized curvature is positive definite. The role and topology-only variants are eligible for validation selection. The data used to design the recovery were the training graphs and sampler diagnostics.
+
+\subsection{What the models have in common}
+
+Let $H$ be the one-hot membership matrix and $B$ a symmetric block predictor on the latent or link scale. $HBH^\top$ has rank at most $K$ and an eigendecomposition, so a sufficiently ranked eigenmodel represents it. The AME uses continuous latent coordinates plus optional additive effects. The correspondence concerns representable predictors and permits a common link mapping. Priors and fitted probabilities remain specific to each model. A dependent ERGM instead couples dyads directly on the joint graph support. Similar realized triangles can result from a concentrated group propensity in an SBM, eigenstructure in AME, or an explicit shared-partner statistic in an ERGM. The candidate fits can be jointly invariant under permutation of node indices and their covariates. For latent-variable models a consistent construction across roster sizes can be given by augmenting node draws. Common ERGM specifications with dependent terms lack general sample consistency across graph sizes \cite{orbanz2015,shalizi2013}.
+
+\input{results-and-discussion.tex}
+\bibliographystyle{plain}
+\bibliography{references}
+\clearpage
+\input{appendix.tex}
+\end{document}
+

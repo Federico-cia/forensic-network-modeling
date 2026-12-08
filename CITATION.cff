@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this project, cite the replication study and the original data and methods."
+title: "Reconstructing Recorded Co-attendance in Operation Infinito"
+type: software
+authors:
+  - name: "Forensic Network Modeling project contributors"
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+references:
+  - type: article
+    authors:
+      - family-names: Hoff
+        given-names: Peter D.
+    title: "Additive and Multiplicative Effects Network Models"
+    year: 2021
+    doi: "10.1214/19-STS757"
+  - type: article
+    authors:
+      - family-names: Legramanti
+        given-names: Sirio
+      - family-names: Rigon
+        given-names: Tommaso
+      - family-names: Durante
+        given-names: Daniele
+      - family-names: Dunson
+        given-names: David B.
+    title: "Extended Stochastic Block Models with Application to Criminal Networks"
+    year: 2022
+    doi: "10.1214/21-AOAS1595"
+

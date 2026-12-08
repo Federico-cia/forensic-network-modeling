@@ -1,0 +1,72 @@
+\section{Experimental design}
+
+All families receive the same masks and outcome. Each split assigns approximately 70\% of unordered dyads to training, 10\% to validation and 20\% to testing, independently of labels (flooring the validation and test counts). A known zero enters the likelihood, while a masked zero and a masked one both enter as missing. We take one probability per unordered dyad and hide both symmetric entries together. Spectral and role-adjusted SBM fits use observed training edges for their initialization and omit masked outcomes from all likelihood contributions. Role-informed candidates receive identical endpoint counts. Documented locales and full-network centralities are reserved for evaluation.
+
+We select within family and information regime by validation log loss and keep the fitting graph unchanged for testing. The independent probit, sensitivity configurations and designated secondary configurations are reported separately. We report test ROC-AUC, average precision (AP, the stepwise precision--recall integral), mean Bernoulli log loss, Brier score and calibration. Label imbalance is reflected by comparing AP with test prevalence. A decision threshold is chosen by validation F1 for the ancillary precision and recall calculations. Pointwise probabilities are scored with a clipping floor of $10^{-12}$, and the dependent ERGM estimated marginal uses a half-count smoothing correction. In the study profile, each AME fit uses two chains of 380 warm-up and 620 post-warm-up scans, retaining every fifth draw. The Bayesian SBM uses two chains of 200 warm-up and 280 post-warm-up scans, retaining every fourth draw. The masks reuse the same graph. Their dispersion describes sensitivity to the masking experiment, with no IID confidence interval or significance claim.
+
+Generative assessment uses whole graphs on the original roster at fixed covariates. AME and Bayesian SBM draw parameters and latent effects from the fit before Bernoulli replications. The two-stage SBM uses its fitted probabilities, and the ERGM uses unconstrained simulation at the fitted coefficients. This task complements conditional completion. It asks whether the fitted model generates degrees, closure, triad counts and locale contrast similar to the recorded graph. The reference graph contains both training and withheld dyads, so checks are descriptive rather than calibrated hypothesis tests. We report the first prespecified seed for generative figures. For simulation we use two cross-sectional scenarios per generating family (42 and 60 nodes), changing baseline sparsity and signal jointly. We retain the same masking and validation protocol.
+
+\section{Empirical results}
+
+\begin{table}[ht]
+\centering\small
+\caption{Test scores averaged across shared masks after validation selection within each family and information regime. SD is the split-to-split sample SD in log loss. AP is average precision.}
+\begin{tabular}{llrrrrrr}
+\toprule Family & Input & ROC-AUC & AP & Log loss & SD & Brier & Splits\\
+\midrule
+\input{../results/tables/predictive.tex}
+\end{tabular}
+\label{tab:predictive}
+\end{table}
+
+\input{findings.tex}
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{prediction.pdf}
+\caption{Test log loss by model family and information regime. Each point is a split and the bar is the split mean. Lower values are preferable.}
+\end{figure}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Observed statistics and median [5th, 95th percentiles] of full-network replications at the first split, for validation-selected topology-only models. Locale contrast is within-minus-between locale density.}
+\begin{tabular}{lrrrr}
+\toprule Statistic & Observed & AME & SBM & ERGM\\
+\midrule
+\input{../results/tables/gof.tex}
+\end{tabular}
+\label{tab:gof}
+\end{table}
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{latent.pdf}
+\caption{Two label-invariant summaries for the first split. The interaction heatmap reports a latent probit surface. DP-SBM co-assignment reports a posterior probability. Both are ordered by external locale for display.}
+\end{figure}
+
+\section{Controlled simulation}
+
+\begin{table}[ht]
+\centering\small
+\caption{Synthetic test scores by data-generating process, for validation-selected topology-only models. Each row averages the indicated number of generated graphs and their corresponding masks.}
+\begin{tabular}{llrrr}
+\toprule Generator & Fitted family & Log loss & AP & Graphs\\
+\midrule
+\input{../results/tables/simulation.tex}
+\end{tabular}
+\label{tab:simulation}
+\end{table}
+
+The simulation compares four known generating mechanisms: heterogeneous Gaussian nodal effects, a signed rank-two probit AME with additive effects, a three-block Bernoulli SBM, and a fixed-coefficient degree-plus-GWESP ERGM. Generator labels are held outside the fitting pipeline. The selected family may vary across masks and network sizes. Two graphs per mechanism are enough to illustrate model behavior, with substantial run-to-run and graph-to-graph uncertainty. The scenarios jointly change size, intercept, and strength; the experiment cannot separately identify the effect of each or assess directed reciprocity. Candidate selection and scoring use the target probabilities from Eq.~\eqref{eq:ame}, the beta-Bernoulli integration, or conditional ERGM simulations as applicable.
+\input{simulation-findings.tex}
+
+\section{Forensic interpretation and limitations}
+
+In surveillance-derived data, fitted additive heterogeneity reflects a mixture of exposure and co-attendance propensity. Centrality and latent interactions can summarize how the observed graph is organized and support audit priorities at the aggregate level. A block can correspond to a set of similar connection profiles, including two groups that often interact with the same intermediaries. Even a high reconstruction probability is conditional on the curated observation process, topology and covariates. Recorded meetings carry no measured transfer amount, transaction direction, payment timestamp or cash-flow evidence. A membership, centrality score, leadership code or predicted edge cannot establish culpability.
+
+Uniform dyad masking measures robustness to randomly removed entries once the graph exists. Actual missed observations may depend on location, participant roles, surveillance coverage or the case file's construction. Selection of known attendees in large locali may amplify both density and apparent group boundaries. The event projection can elevate closure, and the available release omits the within-small-locale square. These factors limit generalization to actors absent from the model roster and to other investigations. A temporal event-level analysis would distinguish one large meeting from many recurring bilateral relationships. A multilayer transaction design with independent audit labels could ask forensic-finance questions about roles and flows directly.
+
+Finite-chain uncertainty matters differently across methods. AME factor updates and the single-site SBM sampler may explore distinct posterior modes slowly. R-hat and effective sample size for scalar summaries cannot guarantee mixing of all dyad probabilities. ERGM convergence requires examination of both constrained and unconstrained graph simulations, and coefficient plug-in replications omit estimation uncertainty. The covariate-informed block competitors have more limited partition uncertainty treatment than AME. Selection is based on validation log loss over the documented grids, which differ in candidate breadth. The ranking concerns those estimators and compute budgets.
+
+\section{Conclusion}
+
+On the specified reconstruction task the lowest split-mean losses came from \BestBlindFamily{} in the topology-only comparison and \BestRoleFamily{} in the role-informed comparison. The generative checks, posterior summaries, and computation records give complementary criteria for judging whether a family serves the analyst's purpose. AME offers a common model for nodal heterogeneity, covariate effects and continuous latent interaction, while the alternative families expose block structure or encode direct graph-level dependence. Reliable extension to new investigations requires evidence about how attendance or financial relationships become observable.
+

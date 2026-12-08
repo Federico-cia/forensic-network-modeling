@@ -1,0 +1,15 @@
+"seed","scenario","model","additive_sd","interaction_sd","additive_intervals_excluding_zero"
+4101,"infinito","probit",NA,NA,NA
+4101,"infinito","probit_role",NA,NA,NA
+4101,"infinito","srm",0.348179870647225,NA,22
+4101,"infinito","srrm",0.25474774476523,NA,14
+4101,"infinito","multiplicative_r2",NA,1.66326906239546,NA
+4101,"infinito","ame_r1",0.936712547241865,2.33701771260952,40
+4101,"infinito","ame_r2",1.57623731015201,3.42488822058257,39
+4101,"infinito","ame_r3",1.51194261884964,3.62739807276233,28
+4101,"infinito","ame_r5",0.767084904661003,4.1638500852677,5
+4101,"infinito","ame_role_r1",0.615666402650223,1.94645481515891,31
+4101,"infinito","ame_role_r2",1.02556227519417,3.466536519153,26
+4101,"infinito","ame_role_r3",1.09089550496327,3.8727570417116,24
+4101,"infinito","ame_role_r5",0.538203471751758,3.81001796810369,2
+4101,"infinito","ame_role_r2_tight",1.24125418526189,3.18220229786603,33

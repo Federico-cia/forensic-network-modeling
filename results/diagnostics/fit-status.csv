@@ -1,0 +1,225 @@
+"seed","scenario","model","error","warnings","iterations","failure","min_ergm_ess","final_scaled_score","max_abs_geweke","completion_density_ess","replicated_density_ess","optimization_code"
+4101,"infinito","probit","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","probit_role","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","srrm","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","multiplicative_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ame_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ame_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ame_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ame_role_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ame_role_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ame_role_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ame_role_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ame_role_r2_tight","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","sbm_classical","","",NA,NA,NA,NA,NA,NA,NA,0
+4101,"infinito","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","sbm_k5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","sbm_k7","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","sbm_dp_alt","","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","sbm_degree","","",NA,NA,NA,NA,NA,NA,NA,0
+4101,"infinito","sbm_role","","",NA,NA,NA,NA,NA,NA,NA,0
+4101,"infinito","sbm_degree_role","","",NA,NA,NA,NA,NA,NA,NA,0
+4101,"infinito","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
+4101,"infinito","ergm_degree","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ergm_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ergm_role","","",5,FALSE,NA,NA,NA,NA,NA,NA
+4101,"infinito","ergm_role_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4101,"infinito","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,34.5898801072177,1.22484398026672,NA,116.889737699081,49.801139574179,NA
+4101,"infinito","ergm_role_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,16.4595805650383,1.57291598825563,NA,180,120,NA
+4102,"infinito","probit","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","probit_role","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","srrm","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","multiplicative_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ame_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ame_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ame_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ame_role_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ame_role_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ame_role_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ame_role_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ame_role_r2_tight","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","sbm_classical","","",NA,NA,NA,NA,NA,NA,NA,0
+4102,"infinito","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","sbm_k5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","sbm_k7","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","sbm_dp_alt","","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","sbm_degree","","",NA,NA,NA,NA,NA,NA,NA,0
+4102,"infinito","sbm_role","","",NA,NA,NA,NA,NA,NA,NA,0
+4102,"infinito","sbm_degree_role","","",NA,NA,NA,NA,NA,NA,NA,0
+4102,"infinito","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
+4102,"infinito","ergm_degree","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ergm_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ergm_role","","",5,FALSE,NA,NA,NA,NA,NA,NA
+4102,"infinito","ergm_role_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4102,"infinito","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,43.3437466398357,1.55337466066569,NA,134.53635607785,NA,NA
+4102,"infinito","ergm_role_penalized","","Fixed-budget penalized observed-score fit; curvature was indefinite, intervals omitted.",20,FALSE,34.2032336895439,1.90102941729922,NA,180,NA,NA
+4103,"infinito","probit","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","probit_role","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","srrm","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","multiplicative_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ame_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ame_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ame_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ame_role_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ame_role_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ame_role_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ame_role_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ame_role_r2_tight","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","sbm_classical","","",NA,NA,NA,NA,NA,NA,NA,0
+4103,"infinito","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","sbm_k5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","sbm_k7","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","sbm_dp_alt","","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","sbm_degree","","",NA,NA,NA,NA,NA,NA,NA,0
+4103,"infinito","sbm_role","","",NA,NA,NA,NA,NA,NA,NA,0
+4103,"infinito","sbm_degree_role","","",NA,NA,NA,NA,NA,NA,NA,0
+4103,"infinito","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
+4103,"infinito","ergm_degree","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ergm_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ergm_role","","",5,FALSE,NA,NA,NA,NA,NA,NA
+4103,"infinito","ergm_role_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4103,"infinito","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,38.5456228656736,1.96174197125465,NA,180,NA,NA
+4103,"infinito","ergm_role_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,38.555510413418,1.84361668939112,NA,180,NA,NA
+4104,"infinito","probit","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","probit_role","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","srrm","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","multiplicative_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ame_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ame_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ame_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ame_role_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ame_role_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ame_role_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ame_role_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ame_role_r2_tight","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","sbm_classical","","",NA,NA,NA,NA,NA,NA,NA,0
+4104,"infinito","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","sbm_k5","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","sbm_k7","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","sbm_dp_alt","","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","sbm_degree","","",NA,NA,NA,NA,NA,NA,NA,0
+4104,"infinito","sbm_role","","",NA,NA,NA,NA,NA,NA,NA,0
+4104,"infinito","sbm_degree_role","","",NA,NA,NA,NA,NA,NA,NA,0
+4104,"infinito","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
+4104,"infinito","ergm_degree","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ergm_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ergm_role","","",5,FALSE,NA,NA,NA,NA,NA,NA
+4104,"infinito","ergm_role_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
+4104,"infinito","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,42.9478736228527,1.56630529793488,NA,122.409710325794,NA,NA
+4104,"infinito","ergm_role_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,25.0337814905475,2.06574486000954,NA,180,NA,NA
+83101,"additive","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+83101,"additive","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+83101,"additive","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+83101,"additive","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+83101,"additive","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
+83101,"additive","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,66.7342815574066,0.226596011056225,NA,187.178167364253,NA,NA
+83102,"additive","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+83102,"additive","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+83102,"additive","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+83102,"additive","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+83102,"additive","ergm_edges","","",6,FALSE,NA,NA,NA,NA,NA,NA
+83102,"additive","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,30.1704394706994,8.58646549675234,NA,230.003930153189,NA,NA
+83201,"ame","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+83201,"ame","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+83201,"ame","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+83201,"ame","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+83201,"ame","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'?",6,FALSE,NA,NA,NA,NA,NA,NA
+83201,"ame","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,74.1638363102805,0.146636507577772,NA,83.3016358636222,NA,NA
+83202,"ame","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+83202,"ame","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+83202,"ame","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+83202,"ame","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+83202,"ame","ergm_edges","","",5,FALSE,NA,NA,NA,NA,NA,NA
+83202,"ame","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,14.3079863334525,1.11701596815177,NA,180,NA,NA
+83401,"ergm","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+83401,"ergm","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+83401,"ergm","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+83401,"ergm","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+83401,"ergm","ergm_edges","","",5,FALSE,NA,NA,NA,NA,NA,NA
+83401,"ergm","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,160,0.138637084695607,NA,180,NA,NA
+83402,"ergm","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+83402,"ergm","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+83402,"ergm","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+83402,"ergm","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+83402,"ergm","ergm_edges","","",5,FALSE,NA,NA,NA,NA,NA,NA
+83402,"ergm","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,29.8663839150702,0.234350781282154,NA,180,NA,NA
+83301,"sbm","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+83301,"sbm","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+83301,"sbm","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+83301,"sbm","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+83301,"sbm","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
+<f5><dc>
+' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
+83301,"sbm","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,160,0.174148767901307,NA,120.769723861381,NA,NA
+83302,"sbm","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
+83302,"sbm","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
+83302,"sbm","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
+83302,"sbm","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
+83302,"sbm","ergm_edges","","",5,FALSE,NA,NA,NA,NA,NA,NA
+83302,"sbm","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,68.6270081020301,0.123254505899333,NA,143.736686954979,NA,NA

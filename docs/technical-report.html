@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Technical and educational report</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="technical-and-educational-report">Technical and educational
+report</h1>
+<h2 id="the-question-and-the-unit-of-analysis">The question and the unit
+of analysis</h2>
+<p>For two people already present in the published Infinito roster, how
+well can the models reconstruct whether the case record shows at least
+one co-attendance? The probability is conditional on the record and on
+the training mask. Its meaning is therefore narrower than the
+probability of a future meeting or the probability of an illicit
+association. See <a href="../data/README.md">the data guide</a> for
+procurement and AML alternatives.</p>
+<p>The co-attendance projection connects every pair attending a recorded
+event. If five people attended, their event alone could contribute ten
+dyads and ten triangles. Triadic closure may consequently be a property
+of the archival projection. Same-locale density summarizes documented
+affiliation overlap, while degree dispersion measures variation in each
+individual's number of co-attendees. Degree correlation, isolates and
+component sizes report additional structure. For this symmetric graph
+the two matrix cells for a pair represent one event indicator, so
+directed reciprocity is undefined.</p>
+<h2 id="ame-and-hoffs-arguments">AME and Hoff's arguments</h2>
+<p>Hoff's social relations model (§2) decomposes a dyad into a fixed
+mean, two node effects and an error. For symmetric binary co-attendance
+we use one shared effect per node. In the latent normal model,
+covariance for the incident pairs ij and ik equals the node-effect
+variance when regression inputs are fixed. SRRM adds the endpoint
+leadership count. The independent probit drops the nodal and
+multiplicative components, which exposes how much prediction depends on
+knowing something about each endpoint.</p>
+<p>Hoff's §3 adds the bilinear term. In §5.2 the symmetric version is
+the signed eigenmodel UΛUᵀ. A positive eigenvalue promotes
+same-direction interactions and a negative one can produce similar
+profiles with a different connection preference. Let H be a membership
+indicator matrix. Every K-block predictor HΘHᵀ is symmetric with rank at
+most K and therefore has a signed eigen-decomposition. Continuous
+coordinates allow transitions and mixed interaction patterns beyond
+constant profiles within a block. This comparison holds on a shared
+predictor scale and says nothing by itself about ranking, priors or
+finite-sample prediction.</p>
+<p>In Hoff's §§4 and 6, the threshold of the latent variable creates a
+probit likelihood and permits Gibbs-style data augmentation. With latent
+mean η, the observed positive class draws Z ∼ N(η,1) above zero and the
+negative class draws below zero. Masked cells contribute neither
+truncation. Integrating out Z gives Φ(η). Averaging Φ(η) across retained
+draws estimates the held-out probability with less Monte Carlo noise
+than counting realized binary edges. In <a
+href="../src/ame.R">src/ame.R</a>, the callback observes package states
+without drawing anything. It verifies the retained binary replicate and
+additive means against the library's returned summaries. The fit reports
+regression quantiles, nodal variance, node-effect intervals, interaction
+RMS and log-likelihood on the observed dyads. On the first split, the
+heatmap of the average interaction matrix avoids factor sign, label and
+rotation artifacts. Orthogonal axis alignment would give another
+possible visualization, but the surface is the directly identified
+prediction component.</p>
+<p>The symmetric package code estimates one nodal variance and fixes the
+latent probit scale at one. Sender–receiver covariance and opposite-edge
+residual correlation belong to the directed version. The rank comparison
+changes the interaction capacity. The g sensitivity changes the scale of
+the regression prior, leaving the symmetric factor update and nodal
+variance rule intact. Changing those package-internal priors would
+require a separate estimator or an explicit source-level
+modification.</p>
+<h2 id="finite-and-dirichlet-process-block-models">Finite and
+Dirichlet-process block models</h2>
+<p>The Bayesian finite SBM assumes a Dirichlet distribution on K labeled
+group frequencies. If the total concentration is α, an available
+assignment has weight nₖ + α/K before considering edges. Within each
+block pair Kℓ, observed 1s and observed 0s are sufficient statistics
+under the Bernoulli model. With A,B beta shapes, a draw of the
+probability after observing s,f comes from Beta(A+s,B+f). Collapsing the
+probability before changing a node's assignment produces a ratio of beta
+functions. For example, an empty candidate-to-neighbor block with a
+uniform prior has prior predictive probability 1/2 for one edge and 1/3
+for two successes. The second observation shares an uncertain θ and
+hence raises the conditional chance of success. This is the conjugate
+update calculated in <a href="../src/sbm.R">src/sbm.R</a>.</p>
+<p>The DP replaces the finite labeling prior by the Chinese restaurant
+process. When one node is resampled, it can join any occupied class or
+instantiate a new class with weight α. At n nodes there can be at most n
+occupied groups, but the underlying exchangeable partition can grow as n
+increases. This follows the species-sampling connection in Bayesian
+nonparametrics. A rank-five AME and a five-block Bayesian SBM remain
+finite in their fixed-dimensional structural choices. They can still
+contain one effect or assignment per node. A large fixed parameter
+vector alone does not make a model Bayesian nonparametric. The DP
+extension in this project is the simplest member of a wider class of
+random partition priors and differs from the original authors'
+supervised Gnedin process.</p>
+<p>The finite model has label switching because any permutation of
+labels yields the same likelihood. The estimated posterior probability
+of two nodes being co-assigned is invariant to switching. The released
+table reports the representative partition's adjusted Rand agreement
+with the coded locales and quantiles of ARI under sampled partitions.
+The locale benchmark shares institutional provenance with the network.
+Small ARI can also mean the model finds structural equivalence across
+locales. The classical variants learn a training-only partition, then
+estimate binary probabilities with shrinkage, optionally using role and
+nodal degree offsets. Those offsets are estimated from eligible training
+outcomes in the likelihood, not calculated from the complete graph's
+degrees. Their reported coefficient estimates condition on the learned
+partition.</p>
+<h2 id="ergm-and-marginal-prediction">ERGM and marginal prediction</h2>
+<p>The exponential-family probability of a graph is exp(θ·g(y) − ψ(θ)).
+A toggle changes a local conditional log odds by θ·Δg. With just an edge
+statistic the normalizer factorizes and a Bernoulli fit is exact. GWESP
+assigns diminishing contributions to successive shared neighbors of an
+existing edge. It affects both the added edge and edges that gain a
+shared partner. The geometrically weighted degree statistic similarly
+transforms the distribution of degrees instead of adding a coefficient
+for each node.</p>
+<p>With missing dyads the numerator is a sum over legal completions. Its
+score is the simulated average statistic under the graph conditioned on
+the training entries minus the unconditional graph average. <a
+href="../src/ergm.R">src/ergm.R</a> uses statnet to target this score.
+The fixed-budget alternative subtracts a Gaussian penalty gradient,
+averages the last five damped scoring updates, and records the remaining
+scaled score. Its Laplace approximation to coefficient uncertainty uses
+the unconditional statistic covariance minus the conditional covariance
+plus penalty curvature. Indefinite estimated curvature yields a missing
+interval. It records errors, iteration limits and MCMC summaries, and
+uses an independent-edge starting coefficient for dyad-dependent models.
+The validation and test probabilities average thousands of possible
+changes across a chain with exactly the missing dyads enabled, including
+hidden positives and negatives. The experiment checks after simulation
+that every observed entry stayed fixed. Centered at a single completion,
+a toggle probability would instead be conditional on that completion.
+The generative plots remove the observation constraint and simulate from
+the fitted joint distribution.</p>
+<h2 id="exchangeability-computation-and-generalization">Exchangeability,
+computation and generalization</h2>
+<p>The public Bocconi syllabus for 20605 connects de Finetti
+exchangeability, nonparametric priors, Monte Carlo methods and
+probabilistic matrix factorization. The public syllabus and primary
+literature supplied the course context. The lesson PDFs listed in the
+brief were unavailable. <a
+href="https://didattica.unibocconi.it/ts/tsn_anteprima.php?IdPag=5066&amp;anno=2027&amp;cod_ins=20605">Bocconi
+Machine Learning II</a> · <a
+href="https://doi.org/10.1109/TPAMI.2014.2334607">Exchangeable
+arrays</a></p>
+<ul>
+<li><strong>Exchangeability and projectivity.</strong> Joint
+exchangeability permutes both axes with the same node relabeling, along
+with associated covariates. It allows shared-node dependence. IID dyads
+are stronger. The DP partition has a consistent CRP rule as new vertices
+arrive, which illustrates how a coherent family of finite distributions
+can arise from an infinite construction. Exchangeability at one fixed
+size alone does not imply projectivity. ERGMs with arbitrary dependent
+statistics need not be projective across node-induced subgraphs. <a
+href="https://doi.org/10.1214/12-AOS1044">Shalizi and Rinaldo</a></li>
+<li><strong>Bayesian computation.</strong> Gibbs conditional updates and
+collapsed Gibbs updates exploit different conjugacies. Finite-chain
+posterior averages carry Monte Carlo error. Rank-normalized split R-hat
+compares within- and between-chain variation, and ESS describes
+simulation precision under autocorrelation. Zanella and Roberts show how
+parametrization and blocking can change mixing in related Gaussian
+hierarchical models. That principle motivates looking separately at
+regression, additive scale and latent structure here. Interpret poor
+diagnostics even when prediction remains stable. In the tables, compare
+diagnostics for regression coefficients, nodal variance, invariant
+interaction size, and the number of occupied blocks. <a
+href="https://doi.org/10.1214/20-BA1221">Vehtari et al.</a> · <a
+href="https://arxiv.org/abs/1703.06098">Zanella and Roberts</a></li>
+<li><strong>Complexity and generalization.</strong> Rank selection
+regularizes the model capacity by validation. A rank-R factorization
+carries roughly O(nR) factor coordinates, although every potential dyad
+enters the dense predictor. More latent dimensions can sharpen
+individual interactions without helping held-out log loss. Compared with
+a learned neural embedding, the model's likelihood and latent structure
+expose what is being averaged and provide a posterior predictive
+distribution. Variational inference could trade posterior fidelity for
+faster optimization. Capacity, optimization and generalization are
+distinct questions in both settings. <a
+href="https://www.unibocconi.it/en/faculty/carlo-baldassi">Baldassi,
+research overview</a></li>
+</ul>
+<h2 id="reading-the-results">Reading the results</h2>
+<p>Start with <a href="../results/tables/selected-summary.csv">selected
+scoring</a>, then use <a
+href="../results/metrics/calibration.csv">calibration</a>, <a
+href="../results/diagnostics/gof.csv">replication statistics</a>, <a
+href="../results/diagnostics/mcmc.csv">chain summaries</a>, and <a
+href="../results/diagnostics/fit-status.csv">fit status</a> to see their
+trade-offs. AUC assesses pairwise ranking, AP measures ranked retrieval
+under class imbalance, and the proper scores test probability quality.
+In repeated masks a high AP does not entail calibration. A model that
+matches the local degree and triangle distributions unconditionally can
+still miss which pairs should close triangles. Raw elapsed times include
+machine contention. Compare the patterns and use the configurations to
+assess how the computation scales.</p>
+<p>Across four real masks, the topology-only averages for log loss were
+0.143 for AME, 0.239 for SBM and 0.446 for ERGM. With role the
+corresponding losses were 0.140, 0.264 and 0.434. Role therefore had
+small incremental predictive value in AME and improved ERGM log loss
+while reducing its average precision. The mean test ranking concerns
+predictors using these candidate grids and budgets. For generative
+performance, observed transitivity was 0.595. The first-mask replication
+medians were 0.545, 0.470 and 0.217 for AME, SBM and ERGM respectively.
+In the block benchmark, a stronger prior for new groups and a change to
+the beta probability prior sharpened prediction and reduced agreement
+with the coded locales.</p>
+<p>The four-chain follow-up uses the same first split to examine the
+effect of compute. Rank-five topology-only test loss changed from 0.142
+to 0.125, and role-informed rank-two test loss changed from 0.186 to
+0.177. Interaction RMS R-hat still measured 2.38 and 1.85. The dyad
+predictor can perform well while the sampler moves slowly across
+posterior regions, so its predictive success provides limited evidence
+about a stable latent decomposition. First-split rank-two leadership
+also depended strongly on the regression prior, with a mean of 2.27
+under the study default and 0.19 under the tighter alternative. The two
+fits had similar test loss.</p>
+<p>Reproduce the two longer fits by running
+experiments/ame_chain_sensitivity.R. The validation-selected study
+comparison uses its original budget.</p>
+<h2 id="oral-examination">Oral examination</h2>
+<ol type="1">
+<li><strong>Why are both cells masked for a dyad?</strong> They encode
+the same unordered observation. Allowing one into the likelihood gives
+away the answer to the other.</li>
+<li><strong>Why is SRM different from an independent probit?</strong> A
+shared nodal random effect induces dependence across dyads that share an
+endpoint and supplies personalized propensities for reconstruction.</li>
+<li><strong>How can an eigenmodel represent an SBM?</strong> A symmetric
+block predictor is HΘHᵀ. Its rank is at most the number of blocks and
+its eigencomponents reconstruct it.</li>
+<li><strong>How can a DP prior have finitely many groups in the observed
+sample?</strong> It permits unbounded growth across sample sizes. The
+number occupied among n observations remains at most n.</li>
+<li><strong>How does an ERGM predict one unknown edge?</strong> Fix
+known training dyads, sample over every missing dyad together and
+average the edge's state. One toggle logit conditions on the rest of the
+graph.</li>
+<li><strong>Why can simulation detect something the test score
+misses?</strong> Test scoring compares observations one dyad at a time.
+Joint replication checks the distribution of whole-graph structures,
+including motifs and degrees.</li>
+<li><strong>Does a leading role coefficient establish causal
+influence?</strong> It is an association conditional on the model, other
+covariates and surveillance-derived selection. The same records may
+influence both an observed role and an edge.</li>
+<li><strong>Would you claim converged posteriors when test metrics
+stabilize?</strong> Stable lower-dimensional predictions can coexist
+with poorly explored latent modes. Inspect multiple invariant and scalar
+diagnostics alongside prediction.</li>
+<li><strong>What would a real AML extension require?</strong> A defined
+transaction unit, time-respecting validation, explicit exposure and
+sampling models, and external evidence for the downstream
+interpretation.</li>
+</ol>
+</body>
+</html>
