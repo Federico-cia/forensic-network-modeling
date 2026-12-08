@@ -1,0 +1,23 @@
+# Tested with Python 3.12.16 on Windows.
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+llvmlite==0.44.0
+Markdown==3.8.2
+matplotlib==3.10.3
+networkx==3.4.2
+numba==0.61.2
+numpy==2.2.6
+packaging==26.4
+pandas==2.2.3
+Pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+pytz==2026.6
+rdata==1.0.0
+scipy==1.15.3
+typing_extensions==4.16.0
+tzdata==2026.6
+xarray==2025.4.0
+

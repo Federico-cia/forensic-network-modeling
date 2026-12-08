@@ -1,10 +1,10 @@
 # Data and provenance
 
-The study uses the 84 by 84 Infinito matrix released with Legramanti, Rigon, Durante and Dunson (2022). The download is pinned to Git revision 7310c81774ee8428ba94a68b069f1f0e60f99b95 and checked against MD5 ada5c3d0f599a4cd82c1c934bae7e19a before reading. Run any profile once, or run the acquisition command from the repository root. [Paper](https://doi.org/10.1214/21-AOAS1595) · [Replication repository](https://github.com/danieledurante/ESBM) · [Upstream preprocessing](https://github.com/danieledurante/ESBM/blob/7310c81774ee8428ba94a68b069f1f0e60f99b95/Application/application.md)
+The study uses the 84 by 84 Infinito matrix released with Legramanti, Rigon, Durante and Dunson (2022). The download is pinned to Git revision 7310c81774ee8428ba94a68b069f1f0e60f99b95 and validated against SHA-256 a32ba7ae1d15d6073f6ed75a94137f15bed35de78b3a44c82c8a37b303016f61 before parsing in Python. Run any profile once, or run the acquisition command from the repository root. [Paper](https://doi.org/10.1214/21-AOAS1595) · [Replication repository](https://github.com/danieledurante/ESBM) · [Upstream preprocessing](https://github.com/danieledurante/ESBM/blob/7310c81774ee8428ba94a68b069f1f0e60f99b95/Application/application.md)
 
-    Rscript -e "source('src/data.R'); invisible(read_infinito())"
+    python -c "from src.data import read_infinito; read_infinito()"
 
-The upstream authors began with 156 roster entries and 47 monitored meetings in a 2007–2009 Italian investigation. They corrected several reported participation omissions, filtered the roster and selected the five largest documented locali. This project analyzes the entire resulting within-roster square and retains the authors' binary projection. The RData file also contains the original study's rectangular cross-roster evaluation array. Its rows refer to people outside this paper's target roster.
+The upstream authors began with 156 roster entries and 47 monitored meetings in a 2007–2009 Italian investigation. They corrected several reported participation omissions, filtered the roster and selected the five largest documented locali. This project analyzes the entire resulting within-roster square and retains the authors' binary projection. The upstream archive uses the RData format. The Python rdata parser reads it directly. The archive also contains the original study's rectangular cross-roster evaluation array. Its rows refer to people outside this paper's target roster.
 
 | Field | Role in this study |
 | --- | --- |

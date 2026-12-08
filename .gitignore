@@ -1,19 +1,14 @@
-data/raw/*
-data/processed/
-results/*.rds
-results/parts/
+.venv/
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.ipynb_checkpoints/
+data/raw/
 results/demo/
 results/full/
-.Rhistory
-.RData
-.Rproj.user/
-renv/library/
-renv/staging/
-renv/local/
-paper/*.log
 paper/*.aux
 paper/*.bbl
 paper/*.blg
+paper/*.log
 paper/*.out
-notebooks/*_files/
 

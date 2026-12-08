@@ -2,28 +2,20 @@
 \section{Implementation and replication}
 \label{app:replication}
 
-The repository pins the source file to its Git revision and checks its MD5 before loading it in a private environment. R scripts store the seed, model choices, elapsed wall time and attempted-fit status for each split. The \texttt{results/metrics} tables retain validation scores, test outcomes for prespecified comparators and selected models, calibration bins, and simulations. The \texttt{results/diagnostics} tables retain rank-normalized split R-hat, bulk and tail ESS \cite{vehtari2021}, coefficient estimates and uncertainty, warnings, and observed-data and simulated-fit summaries. Runtime reflects the supplied workstation and may include contention between independent runs.
+The Python pipeline pins the source to its Git revision and SHA-256 digest. The \texttt{rdata} parser converts the upstream file to NumPy arrays. The results store model choices, seeds, fit times, test and validation scores, simulation summaries, and scalar MCMC diagnostics \cite{vehtari2021}.
 
-\paragraph{Priors and data augmentation.} AME binary regression uses a unit variance latent normal. In the symmetric version of the reported package, default nodal scale updates follow its inverse-gamma conditional rule and signed factor updates use its symmetric eigenmodel routine. Tightening the regression prior probes sensitivity of the role coefficient, rank-two predictions, and the additive/multiplicative trade-off. Bayesian SBM uses conjugate beta draws after collapsed reassignment. For a CRP prior, the probability of a new partition block on the next node is $\alpha/(n+\alpha)$. At fixed $K$, posterior weights can instead activate an empty existing slot. Only the former has an unbounded number of potential groups as new nodes arrive.
+\paragraph{AME conditional updates.}
+Let \(s_{ij}=2y_{ij}-1\), \(\eta_{ij}\) be the current linear predictor and \(U\) a uniform draw. The latent score is \(\eta_{ij}-s_{ij}\Phi^{-1}\{U\Phi(s_{ij}\eta_{ij})\}\). The code uses a log-CDF inverse for tail stability. The intercept and leadership coefficient have independent \(N(0,3^2)\) and \(N(0,2.5^2)\) priors, except for the tighter role prior. The nodal variance has prior \(\sigma_a^2\sim\mathrm{IG}(2,1)\), the factor rows are standard Gaussian and the signed diagonal weights are \(N(0,1.5^2)\). With design \(D\) and prior precision \(P_0\), the joint Gaussian update has precision \(D^\top D+P_0\) and information vector \(D^\top z\), with rows restricted to observed dyads. Each factor row uses the same normal form with design rows \(\Lambda u_j\) for the observed neighbors of \(i\).
 
-\paragraph{Scoring and identifiability.} The pairwise rank statistic for ROC-AUC gives tied positive--negative pairs half credit. Average precision uses one step per distinct probability value, avoiding order dependence within equal-probability block pairs. Calibration bins carry counts so that small bins can be recognized. For any saved AME draw, neither a column sign nor its display order is a node-level inferential quantity. For any saved SBM, a relabeling preserves both predictions and co-assignment. Adjusted Rand index compares partition agreements after chance correction, including between-locale links and role-based group patterns only through the partitions they induce.
+\paragraph{Scoring and identifiability.}
+ROC-AUC gives tied positive--negative pairs half credit. Average precision uses one step per distinct probability value. Calibration bins carry counts. Factor signs and permutations preserve the AME interaction. SBM label permutations preserve predictions and co-assignment, and ARI compares partitions after chance correction.
 
-\paragraph{Computational complexity.} Potential dyads scale as $O(n^2)$ even when recorded edges are sparse. AME forms dense predictors and fits Gaussian node and factor updates repeatedly; memory for retained probabilities scales with draws times $n^2$. Classical block prediction can share each block probability, while the sampler must still inspect observed incidents and perform candidate-group updates. ERGM toggle costs depend on endpoints and shared neighbors, and the number of MCMC updates required to approximate Eq.~\eqref{eq:score} can dominate the arithmetic cost. Timings and finite-chain diagnostics support an empirical comparison on this graph, with no asymptotic runtime claims from a single roster.
+\paragraph{Computational complexity.}
+Potential dyads scale as \(O(n^2)\). AME repeatedly forms dense predictors and Gaussian updates, and retaining predictive draws uses memory proportional to draws times \(n^2\). The SBM inspects observed incidents to update candidate-group probabilities. ERGM toggle costs depend on endpoints and shared neighbors. Timing reflects the supplied workstation and may include contention between independent runs.
 
+\paragraph{Regularized ERGM computation.}
+The penalty is \((\theta-m)^\top P(\theta-m)/2\), with \(m\) centered at the training logit density for edges and zero for other coefficients. Its axiswise scales are \(2,0.55,0.18,0.8\) for edges, weighted degree, GWESP and leadership. At each step we solve \((\widehat{\operatorname{Cov}}_{\mathrm{uncond}}(g)+P)d_j=\widehat s_j\), where \(\widehat s_j\) subtracts \(P(\theta_j-m)\) from the observed-data score. Updates are capped by coefficient and use gain \(0.65/\sqrt{1+(j-1)/4}\). Each iteration uses \ErgmDraws{} draws per ensemble. The local curvature estimate subtracts the constrained covariance from the unconstrained covariance and adds \(P\). The completion and replication samplers retain \CompletionDraws{} and \ReplicationDraws{} graphs respectively.
 
+\paragraph{Software tests.}
+The Python tests enumerate every undirected graph on four nodes to validate each ERGM change statistic. The sampler test checks that observed edges and observed nonedges stay fixed and that predictive marginals agree with exact conditional enumeration within Monte Carlo tolerance.
 
-\paragraph{Regularized ERGM computation.} Let \(m\) have edges coordinate
-\(\operatorname{logit}(\bar y_{\mathrm{train}})\) and remaining coordinates
-zero. We use a penalty \((\theta-m)^\top P(\theta-m)/2\), with diagonal \(P\) equal to the inverse squares of standard deviations \(2,0.55,0.18\)
-and \(0.8\) for edges, weighted degree, GWESP and leadership, respectively.
-At step \(j\), the estimated penalized score is \(\widehat s_j =
-\bar g_{\mathrm{cond}}-\bar g_{\mathrm{uncond}}-P(\theta_j-m)\).
-We solve \((\widehat{\operatorname{Cov}}_{\mathrm{uncond}}(g)+P)d_j =
-\widehat s_j\), limit the update in coefficient units and use a decreasing
-gain \(0.65/\sqrt{1+(j-1)/4}\). Each study iteration uses 80 draws in each
-ensemble. The final curvature estimate subtracts the constrained
-covariance from the unconstrained covariance and adds \(P\).
-The completion sampler uses 180 retained graphs and the replication sampler
-uses 120. The penalized score diagnostic is a dimensionless measure of
-remaining numerical error and is interpreted alongside the conditional
-and unconditional graph traces.

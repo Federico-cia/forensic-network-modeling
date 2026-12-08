@@ -1,25 +1,25 @@
-# Reproduced study outputs
+# Python study outputs
 
 | Path | Contents |
 | --- | --- |
-| [tables/selected-summary.csv](tables/selected-summary.csv) | Test scores averaged over the four shared real-data masks after validation selection, with split-level SD for log loss |
-| [metrics/validation.csv](metrics/validation.csv) | Every model attempt, eligibility status, validation scores and elapsed seconds |
-| [metrics/test.csv](metrics/test.csv) | Test scores for the selected models and prespecified secondary comparisons |
-| [metrics/calibration.csv](metrics/calibration.csv) | Probability bins, observed test fractions and counts |
-| [metrics/simulation-test.csv](metrics/simulation-test.csv) | Synthetic test results by generator and graph |
-| [tables/eda.csv](tables/eda.csv) | Observed graph summaries including components, triads, homophily and assortativity |
-| [tables/memberships.csv](tables/memberships.csv) | Partition agreement, group counts and uncertainty summaries |
+| [tables/selected-summary.csv](tables/selected-summary.csv) | Test scores averaged over four real-data masks |
+| [metrics/validation.csv](metrics/validation.csv) | All candidate validation scores and elapsed times, with scenario and seed |
+| [metrics/test.csv](metrics/test.csv) | Real-data test scores for selected and prespecified secondary fits |
+| [metrics/selected-test.csv](metrics/selected-test.csv) | The six validation-selected strategies per real split |
+| [metrics/simulation-test.csv](metrics/simulation-test.csv) | Results for the eight synthetic graphs |
+| [metrics/calibration.csv](metrics/calibration.csv) | First-split probability bins, observed test fractions and counts |
+| [tables/eda.csv](tables/eda.csv) | Full graph summaries, assortativity, and locale contrast |
+| [tables/memberships.csv](tables/memberships.csv) | Partition agreement and assignment uncertainty |
 | [tables/block.csv](tables/block.csv) | Mean predicted probabilities by representative block pair |
-| [tables/invariants.csv](tables/invariants.csv) | AME additive and multiplicative summaries on the first split |
-| [diagnostics/gof.csv](diagnostics/gof.csv) | Statistics for the unconditional network replications on the first real split |
-| [diagnostics/mcmc.csv](diagnostics/mcmc.csv) | Real-data Bayesian chain summaries and posterior Monte Carlo intervals |
-| [diagnostics/ergm.csv](diagnostics/ergm.csv) | ERGM coefficient estimates and uncertainty, plus conditional plug-in role coefficients for SBM |
-| [diagnostics/ergm-score-traces.csv](diagnostics/ergm-score-traces.csv) | Fixed-budget penalized ERGM score and simulated densities along the computing path |
-| [diagnostics/fit-status.csv](diagnostics/fit-status.csv) | Warnings, failure messages and available convergence diagnostics |
-| [diagnostics/environment.txt](diagnostics/environment.txt) | Software versions and source checksum |
-| [figures/](figures/) | PDF and PNG figures for the paper and aggregate diagnostic visualizations |
+| [diagnostics/gof.csv](diagnostics/gof.csv) | Statistics for the first-split unconditional networks |
+| [diagnostics/mcmc.csv](diagnostics/mcmc.csv) | Posterior summaries, rank-normalized split R-hat and effective sample sizes |
+| [diagnostics/chain-traces.csv](diagnostics/chain-traces.csv) | First-split scalar posterior draws |
+| [diagnostics/coefficients.csv](diagnostics/coefficients.csv) | Frequentist ERGM and plug-in SBM coefficient summaries |
+| [diagnostics/ergm-path.csv](diagnostics/ergm-path.csv) | Penalized observed-score iterations and simulated densities |
+| [diagnostics/fit-status.csv](diagnostics/fit-status.csv) | Per-fit optimizer and simulation diagnostics |
+| [diagnostics/longer-chain-metrics.csv](diagnostics/longer-chain-metrics.csv) | Two larger-budget AME refits on the first split |
+| [diagnostics/environment.txt](diagnostics/environment.txt) | Python environment and source fingerprint |
+| [figures/](figures/) | PDF and PNG figures |
 
-The real test set is drawn independently of labels for each mask, within one recorded graph. The between-mask SD measures sensitivity to the masking design. Raw data and interim checkpoints are fetched or generated locally when rerunning the scripts.
-
-The regularized ERGM uses a fixed numerical budget and the reported role coefficient uncertainty is a local curvature approximation when estimable. Bayesian intervals are summaries of finite chains. The AME four-chain follow-up uses the same first split for sensitivity and is separate from model selection. See the paper for the numerical limitations.
+The selected row for each family and information regime minimizes validation log loss. Test scores are evaluated on a shared mask within each split. The longer-chain checks reuse the first mask for computational sensitivity. Generated TeX fragments under tables are inputs to the paper.
 

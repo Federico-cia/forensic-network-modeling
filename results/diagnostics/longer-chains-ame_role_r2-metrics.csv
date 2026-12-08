@@ -1,2 +1,0 @@
-"model","seed","chains","warmup","retained_per_chain","seconds","roc_auc","ap","log_loss","brier","prevalence","precision","recall","threshold","n","positives"
-"ame_role_r2",4101,4,620,176,204.59795498848,0.965412587412587,0.910687033286024,0.176547254953768,0.0487484928907268,0.179340028694405,0.828125,0.848,0.46366787131119,697,125

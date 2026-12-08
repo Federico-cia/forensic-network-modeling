@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    4101,
+    4102,
+    4103,
+    4104
+  ],
+  "simulation_reps": 2,
+  "budget": {
+    "chains": 4,
+    "ame_warmup": 650,
+    "ame_draws": 260,
+    "ame_thin": 3,
+    "sbm_warmup": 400,
+    "sbm_draws": 220,
+    "sbm_thin": 2,
+    "ergm_steps": 20,
+    "ergm_draws": 60,
+    "completion_draws": 240,
+    "replication_draws": 120
+  }
+}

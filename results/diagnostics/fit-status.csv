@@ -1,225 +1,161 @@
-"seed","scenario","model","error","warnings","iterations","failure","min_ergm_ess","final_scaled_score","max_abs_geweke","completion_density_ess","replicated_density_ess","optimization_code"
-4101,"infinito","probit","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","probit_role","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","srrm","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","multiplicative_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ame_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ame_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ame_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ame_role_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ame_role_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ame_role_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ame_role_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ame_role_r2_tight","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","sbm_classical","","",NA,NA,NA,NA,NA,NA,NA,0
-4101,"infinito","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","sbm_k5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","sbm_k7","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","sbm_dp_alt","","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","sbm_degree","","",NA,NA,NA,NA,NA,NA,NA,0
-4101,"infinito","sbm_role","","",NA,NA,NA,NA,NA,NA,NA,0
-4101,"infinito","sbm_degree_role","","",NA,NA,NA,NA,NA,NA,NA,0
-4101,"infinito","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
-4101,"infinito","ergm_degree","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ergm_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ergm_role","","",5,FALSE,NA,NA,NA,NA,NA,NA
-4101,"infinito","ergm_role_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4101,"infinito","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,34.5898801072177,1.22484398026672,NA,116.889737699081,49.801139574179,NA
-4101,"infinito","ergm_role_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,16.4595805650383,1.57291598825563,NA,180,120,NA
-4102,"infinito","probit","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","probit_role","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","srrm","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","multiplicative_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ame_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ame_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ame_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ame_role_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ame_role_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ame_role_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ame_role_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ame_role_r2_tight","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","sbm_classical","","",NA,NA,NA,NA,NA,NA,NA,0
-4102,"infinito","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","sbm_k5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","sbm_k7","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","sbm_dp_alt","","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","sbm_degree","","",NA,NA,NA,NA,NA,NA,NA,0
-4102,"infinito","sbm_role","","",NA,NA,NA,NA,NA,NA,NA,0
-4102,"infinito","sbm_degree_role","","",NA,NA,NA,NA,NA,NA,NA,0
-4102,"infinito","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
-4102,"infinito","ergm_degree","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ergm_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ergm_role","","",5,FALSE,NA,NA,NA,NA,NA,NA
-4102,"infinito","ergm_role_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4102,"infinito","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,43.3437466398357,1.55337466066569,NA,134.53635607785,NA,NA
-4102,"infinito","ergm_role_penalized","","Fixed-budget penalized observed-score fit; curvature was indefinite, intervals omitted.",20,FALSE,34.2032336895439,1.90102941729922,NA,180,NA,NA
-4103,"infinito","probit","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","probit_role","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","srrm","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","multiplicative_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ame_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ame_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ame_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ame_role_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ame_role_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ame_role_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ame_role_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ame_role_r2_tight","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","sbm_classical","","",NA,NA,NA,NA,NA,NA,NA,0
-4103,"infinito","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","sbm_k5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","sbm_k7","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","sbm_dp_alt","","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","sbm_degree","","",NA,NA,NA,NA,NA,NA,NA,0
-4103,"infinito","sbm_role","","",NA,NA,NA,NA,NA,NA,NA,0
-4103,"infinito","sbm_degree_role","","",NA,NA,NA,NA,NA,NA,NA,0
-4103,"infinito","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
-4103,"infinito","ergm_degree","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ergm_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ergm_role","","",5,FALSE,NA,NA,NA,NA,NA,NA
-4103,"infinito","ergm_role_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4103,"infinito","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,38.5456228656736,1.96174197125465,NA,180,NA,NA
-4103,"infinito","ergm_role_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,38.555510413418,1.84361668939112,NA,180,NA,NA
-4104,"infinito","probit","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","probit_role","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","srrm","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","multiplicative_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ame_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ame_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ame_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ame_role_r1","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ame_role_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ame_role_r3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ame_role_r5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ame_role_r2_tight","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","sbm_classical","","",NA,NA,NA,NA,NA,NA,NA,0
-4104,"infinito","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","sbm_k5","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","sbm_k7","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","sbm_dp_alt","","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","sbm_degree","","",NA,NA,NA,NA,NA,NA,NA,0
-4104,"infinito","sbm_role","","",NA,NA,NA,NA,NA,NA,NA,0
-4104,"infinito","sbm_degree_role","","",NA,NA,NA,NA,NA,NA,NA,0
-4104,"infinito","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
-4104,"infinito","ergm_degree","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ergm_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ergm_role","","",5,FALSE,NA,NA,NA,NA,NA,NA
-4104,"infinito","ergm_role_gwesp","Unconstrained MCMC sampling did not mix at all. Optimization cannot continue.","",NA,NA,NA,NA,NA,NA,NA,NA
-4104,"infinito","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,42.9478736228527,1.56630529793488,NA,122.409710325794,NA,NA
-4104,"infinito","ergm_role_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,25.0337814905475,2.06574486000954,NA,180,NA,NA
-83101,"additive","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-83101,"additive","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-83101,"additive","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-83101,"additive","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-83101,"additive","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
-83101,"additive","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,66.7342815574066,0.226596011056225,NA,187.178167364253,NA,NA
-83102,"additive","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-83102,"additive","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-83102,"additive","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-83102,"additive","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-83102,"additive","ergm_edges","","",6,FALSE,NA,NA,NA,NA,NA,NA
-83102,"additive","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,30.1704394706994,8.58646549675234,NA,230.003930153189,NA,NA
-83201,"ame","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-83201,"ame","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-83201,"ame","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-83201,"ame","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-83201,"ame","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'?",6,FALSE,NA,NA,NA,NA,NA,NA
-83201,"ame","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,74.1638363102805,0.146636507577772,NA,83.3016358636222,NA,NA
-83202,"ame","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-83202,"ame","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-83202,"ame","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-83202,"ame","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-83202,"ame","ergm_edges","","",5,FALSE,NA,NA,NA,NA,NA,NA
-83202,"ame","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,14.3079863334525,1.11701596815177,NA,180,NA,NA
-83401,"ergm","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-83401,"ergm","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-83401,"ergm","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-83401,"ergm","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-83401,"ergm","ergm_edges","","",5,FALSE,NA,NA,NA,NA,NA,NA
-83401,"ergm","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,160,0.138637084695607,NA,180,NA,NA
-83402,"ergm","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-83402,"ergm","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-83402,"ergm","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-83402,"ergm","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-83402,"ergm","ergm_edges","","",5,FALSE,NA,NA,NA,NA,NA,NA
-83402,"ergm","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,29.8663839150702,0.234350781282154,NA,180,NA,NA
-83301,"sbm","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-83301,"sbm","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-83301,"sbm","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-83301,"sbm","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-83301,"sbm","ergm_edges","","strings not representable in native encoding will be translated to UTF-8 | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'? | input string '
-<f5><dc>
-' cannot be translated to UTF-8, is it valid in 'UTF-8'?",5,FALSE,NA,NA,NA,NA,NA,NA
-83301,"sbm","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,160,0.174148767901307,NA,120.769723861381,NA,NA
-83302,"sbm","srm","","",NA,NA,NA,NA,NA,NA,NA,NA
-83302,"sbm","ame_r2","","",NA,NA,NA,NA,NA,NA,NA,NA
-83302,"sbm","sbm_k3","","",NA,NA,NA,NA,NA,NA,NA,NA
-83302,"sbm","sbm_dp","","",NA,NA,NA,NA,NA,NA,NA,NA
-83302,"sbm","ergm_edges","","",5,FALSE,NA,NA,NA,NA,NA,NA
-83302,"sbm","ergm_penalized","","Fixed-budget penalized observed-score fit; approximate Laplace uncertainty.",20,FALSE,68.6270081020301,0.123254505899333,NA,143.736686954979,NA,NA
+scenario,seed,model,family,cov,status,optimizer_success,optimizer_message,optimizer_gradient,scaled_score,laplace_available,completion_density_sd,free_dyad_count
+infinito,4101,probit,AME,False,ok,,,,,,,
+infinito,4101,probit_role,AME,True,ok,,,,,,,
+infinito,4101,srm,AME,False,ok,,,,,,,
+infinito,4101,srrm,AME,True,ok,,,,,,,
+infinito,4101,multiplicative_r2,AME,False,ok,,,,,,,
+infinito,4101,ame_r1,AME,False,ok,,,,,,,
+infinito,4101,ame_r2,AME,False,ok,,,,,,,
+infinito,4101,ame_r3,AME,False,ok,,,,,,,
+infinito,4101,ame_r5,AME,False,ok,,,,,,,
+infinito,4101,ame_role_r1,AME,True,ok,,,,,,,
+infinito,4101,ame_role_r2,AME,True,ok,,,,,,,
+infinito,4101,ame_role_r3,AME,True,ok,,,,,,,
+infinito,4101,ame_role_r5,AME,True,ok,,,,,,,
+infinito,4101,ame_role_r2_tight,AME,True,ok,,,,,,,
+infinito,4101,sbm_classical,SBM,False,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4101,sbm_k3,SBM,False,ok,,,,,,,
+infinito,4101,sbm_k5,SBM,False,ok,,,,,,,
+infinito,4101,sbm_k7,SBM,False,ok,,,,,,,
+infinito,4101,sbm_dp,SBM,False,ok,,,,,,,
+infinito,4101,sbm_dp_alt,SBM,False,ok,,,,,,,
+infinito,4101,sbm_degree,SBM,False,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4101,sbm_role,SBM,True,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4101,sbm_degree_role,SBM,True,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4101,ergm_edges,ERGM,False,ok,,,1.1896039708858552e-13,,,,
+infinito,4101,ergm_degree,ERGM,False,ok,,,,0.0639721827592107,True,0.0035628285371215,1045.0
+infinito,4101,ergm_gwesp,ERGM,False,ok,,,,1.0115002001696642,True,0.0034509816003568,1045.0
+infinito,4101,ergm_role,ERGM,True,ok,,,4.235976014399512e-10,,,,
+infinito,4101,ergm_role_gwesp,ERGM,True,ok,,,,3.933568790765975,True,0.0033417701317819,1045.0
+infinito,4102,probit,AME,False,ok,,,,,,,
+infinito,4102,probit_role,AME,True,ok,,,,,,,
+infinito,4102,srm,AME,False,ok,,,,,,,
+infinito,4102,srrm,AME,True,ok,,,,,,,
+infinito,4102,multiplicative_r2,AME,False,ok,,,,,,,
+infinito,4102,ame_r1,AME,False,ok,,,,,,,
+infinito,4102,ame_r2,AME,False,ok,,,,,,,
+infinito,4102,ame_r3,AME,False,ok,,,,,,,
+infinito,4102,ame_r5,AME,False,ok,,,,,,,
+infinito,4102,ame_role_r1,AME,True,ok,,,,,,,
+infinito,4102,ame_role_r2,AME,True,ok,,,,,,,
+infinito,4102,ame_role_r3,AME,True,ok,,,,,,,
+infinito,4102,ame_role_r5,AME,True,ok,,,,,,,
+infinito,4102,ame_role_r2_tight,AME,True,ok,,,,,,,
+infinito,4102,sbm_classical,SBM,False,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4102,sbm_k3,SBM,False,ok,,,,,,,
+infinito,4102,sbm_k5,SBM,False,ok,,,,,,,
+infinito,4102,sbm_k7,SBM,False,ok,,,,,,,
+infinito,4102,sbm_dp,SBM,False,ok,,,,,,,
+infinito,4102,sbm_dp_alt,SBM,False,ok,,,,,,,
+infinito,4102,sbm_degree,SBM,False,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4102,sbm_role,SBM,True,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4102,sbm_degree_role,SBM,True,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4102,ergm_edges,ERGM,False,ok,,,3.5305092183079984e-14,,,,
+infinito,4102,ergm_degree,ERGM,False,ok,,,,0.1108914907902932,True,0.0037183688831358,1045.0
+infinito,4102,ergm_gwesp,ERGM,False,ok,,,,1.7942358994442016,True,0.003360703517089,1045.0
+infinito,4102,ergm_role,ERGM,True,ok,,,2.945314597324611e-06,,,,
+infinito,4102,ergm_role_gwesp,ERGM,True,ok,,,,6.7165799100269465,False,0.0035446411644539,1045.0
+infinito,4103,probit,AME,False,ok,,,,,,,
+infinito,4103,probit_role,AME,True,ok,,,,,,,
+infinito,4103,srm,AME,False,ok,,,,,,,
+infinito,4103,srrm,AME,True,ok,,,,,,,
+infinito,4103,multiplicative_r2,AME,False,ok,,,,,,,
+infinito,4103,ame_r1,AME,False,ok,,,,,,,
+infinito,4103,ame_r2,AME,False,ok,,,,,,,
+infinito,4103,ame_r3,AME,False,ok,,,,,,,
+infinito,4103,ame_r5,AME,False,ok,,,,,,,
+infinito,4103,ame_role_r1,AME,True,ok,,,,,,,
+infinito,4103,ame_role_r2,AME,True,ok,,,,,,,
+infinito,4103,ame_role_r3,AME,True,ok,,,,,,,
+infinito,4103,ame_role_r5,AME,True,ok,,,,,,,
+infinito,4103,ame_role_r2_tight,AME,True,ok,,,,,,,
+infinito,4103,sbm_classical,SBM,False,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4103,sbm_k3,SBM,False,ok,,,,,,,
+infinito,4103,sbm_k5,SBM,False,ok,,,,,,,
+infinito,4103,sbm_k7,SBM,False,ok,,,,,,,
+infinito,4103,sbm_dp,SBM,False,ok,,,,,,,
+infinito,4103,sbm_dp_alt,SBM,False,ok,,,,,,,
+infinito,4103,sbm_degree,SBM,False,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4103,sbm_role,SBM,True,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4103,sbm_degree_role,SBM,True,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4103,ergm_edges,ERGM,False,ok,,,7.638334409421078e-14,,,,
+infinito,4103,ergm_degree,ERGM,False,ok,,,,0.0129646579072454,True,0.0035361527476127,1045.0
+infinito,4103,ergm_gwesp,ERGM,False,ok,,,,2.015959247745004,True,0.0034890926100694,1045.0
+infinito,4103,ergm_role,ERGM,True,ok,,,1.449853193058459e-08,,,,
+infinito,4103,ergm_role_gwesp,ERGM,True,ok,,,,7.842780487107991,True,0.0036121068387427,1045.0
+infinito,4104,probit,AME,False,ok,,,,,,,
+infinito,4104,probit_role,AME,True,ok,,,,,,,
+infinito,4104,srm,AME,False,ok,,,,,,,
+infinito,4104,srrm,AME,True,ok,,,,,,,
+infinito,4104,multiplicative_r2,AME,False,ok,,,,,,,
+infinito,4104,ame_r1,AME,False,ok,,,,,,,
+infinito,4104,ame_r2,AME,False,ok,,,,,,,
+infinito,4104,ame_r3,AME,False,ok,,,,,,,
+infinito,4104,ame_r5,AME,False,ok,,,,,,,
+infinito,4104,ame_role_r1,AME,True,ok,,,,,,,
+infinito,4104,ame_role_r2,AME,True,ok,,,,,,,
+infinito,4104,ame_role_r3,AME,True,ok,,,,,,,
+infinito,4104,ame_role_r5,AME,True,ok,,,,,,,
+infinito,4104,ame_role_r2_tight,AME,True,ok,,,,,,,
+infinito,4104,sbm_classical,SBM,False,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4104,sbm_k3,SBM,False,ok,,,,,,,
+infinito,4104,sbm_k5,SBM,False,ok,,,,,,,
+infinito,4104,sbm_k7,SBM,False,ok,,,,,,,
+infinito,4104,sbm_dp,SBM,False,ok,,,,,,,
+infinito,4104,sbm_dp_alt,SBM,False,ok,,,,,,,
+infinito,4104,sbm_degree,SBM,False,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4104,sbm_role,SBM,True,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4104,sbm_degree_role,SBM,True,ok,True,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH,,,,,
+infinito,4104,ergm_edges,ERGM,False,ok,,,1.3090879269483937e-08,,,,
+infinito,4104,ergm_degree,ERGM,False,ok,,,,0.0033657064242193,True,0.0033203948188102,1045.0
+infinito,4104,ergm_gwesp,ERGM,False,ok,,,,1.368963577500406,True,0.0032251164873048,1045.0
+infinito,4104,ergm_role,ERGM,True,ok,,,7.916242106276172e-09,,,,
+infinito,4104,ergm_role_gwesp,ERGM,True,ok,,,,6.797314894693378,True,0.0035938592797617,1045.0
+additive,83101,srm,AME,False,ok,,,,,,,
+additive,83101,ame_r2,AME,False,ok,,,,,,,
+additive,83101,sbm_k3,SBM,False,ok,,,,,,,
+additive,83101,sbm_dp,SBM,False,ok,,,,,,,
+additive,83101,ergm_edges,ERGM,False,ok,,,7.967781351370107e-09,,,,
+additive,83101,ergm_gwesp,ERGM,False,ok,,,,0.6513630668188285,True,0.0049306650374621,258.0
+additive,83102,srm,AME,False,ok,,,,,,,
+additive,83102,ame_r2,AME,False,ok,,,,,,,
+additive,83102,sbm_k3,SBM,False,ok,,,,,,,
+additive,83102,sbm_dp,SBM,False,ok,,,,,,,
+additive,83102,ergm_edges,ERGM,False,ok,,,5.03375119365046e-13,,,,
+additive,83102,ergm_gwesp,ERGM,False,ok,,,,12.391448655571084,False,0.0031188919532473,531.0
+ame,83201,srm,AME,False,ok,,,,,,,
+ame,83201,ame_r2,AME,False,ok,,,,,,,
+ame,83201,sbm_k3,SBM,False,ok,,,,,,,
+ame,83201,sbm_dp,SBM,False,ok,,,,,,,
+ame,83201,ergm_edges,ERGM,False,ok,,,3.477218513125991e-12,,,,
+ame,83201,ergm_gwesp,ERGM,False,ok,,,,0.7548874160336836,True,0.0064944932256368,258.0
+ame,83202,srm,AME,False,ok,,,,,,,
+ame,83202,ame_r2,AME,False,ok,,,,,,,
+ame,83202,sbm_k3,SBM,False,ok,,,,,,,
+ame,83202,sbm_dp,SBM,False,ok,,,,,,,
+ame,83202,ergm_edges,ERGM,False,ok,,,1.1498640373197584e-09,,,,
+ame,83202,ergm_gwesp,ERGM,False,ok,,,,18.941185449229884,False,0.0034477042504203,531.0
+sbm,83301,srm,AME,False,ok,,,,,,,
+sbm,83301,ame_r2,AME,False,ok,,,,,,,
+sbm,83301,sbm_k3,SBM,False,ok,,,,,,,
+sbm,83301,sbm_dp,SBM,False,ok,,,,,,,
+sbm,83301,ergm_edges,ERGM,False,ok,,,3.8437608260166733e-07,,,,
+sbm,83301,ergm_gwesp,ERGM,False,ok,,,,0.1275261764432195,True,0.0056576326015786,258.0
+sbm,83302,srm,AME,False,ok,,,,,,,
+sbm,83302,ame_r2,AME,False,ok,,,,,,,
+sbm,83302,sbm_k3,SBM,False,ok,,,,,,,
+sbm,83302,sbm_dp,SBM,False,ok,,,,,,,
+sbm,83302,ergm_edges,ERGM,False,ok,,,2.3754698763589484e-09,,,,
+sbm,83302,ergm_gwesp,ERGM,False,ok,,,,0.3182938433721662,True,0.0047628732965926,531.0
+ergm,83401,srm,AME,False,ok,,,,,,,
+ergm,83401,ame_r2,AME,False,ok,,,,,,,
+ergm,83401,sbm_k3,SBM,False,ok,,,,,,,
+ergm,83401,sbm_dp,SBM,False,ok,,,,,,,
+ergm,83401,ergm_edges,ERGM,False,ok,,,2.404735854888429e-10,,,,
+ergm,83401,ergm_gwesp,ERGM,False,ok,,,,0.1875902347290179,True,0.0076697951232215,258.0
+ergm,83402,srm,AME,False,ok,,,,,,,
+ergm,83402,ame_r2,AME,False,ok,,,,,,,
+ergm,83402,sbm_k3,SBM,False,ok,,,,,,,
+ergm,83402,sbm_dp,SBM,False,ok,,,,,,,
+ergm,83402,ergm_edges,ERGM,False,ok,,,1.021405182655144e-14,,,,
+ergm,83402,ergm_gwesp,ERGM,False,ok,,,,0.0778609078160293,True,0.0044180597847857,531.0
